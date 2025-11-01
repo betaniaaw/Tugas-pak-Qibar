@@ -1,0 +1,44 @@
+/* Rubic 3 x 3 */
+/* baris pertama = merah */
+/* baris kedua = biru */
+/* baris ketiga = hijau */
+
+/* jika menggunakan  display flex */
+/* otomatis akan berbentuk row */
+/* untuk merubah alur menggunakan: */
+/* flex-direction : ???? */
+
+.kakek{
+    width: 400px;
+    height: 400px;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+}
+
+.ayah1, .ayah2, .ayah3{
+    width: 100%;
+    height: 33.3%;
+    display: flex;
+}
+
+.anak1, .anak2, .anak3{
+    background-color: pink;
+    width: 100%;
+    height: 100%;
+    border: 4px solid;
+}
+
+.anak4, .anak5, .anak6{
+    background-color: palevioletred;
+    width: 100%;
+    height: 100%;
+    border: 4px solid;
+}
+
+.anak7, .anak8, .anak9{
+    background-color: pink;
+    width: 100%;
+    height: 100%;
+    border: 4px solid;
+}

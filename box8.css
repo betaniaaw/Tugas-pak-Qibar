@@ -1,0 +1,98 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #ddd;
+  }
+  
+  /* Dasar bendera */
+  .flag {
+    position: relative;
+    width: 360px;
+    height: 240px;
+    background: white;
+    border: 2px solid #000;
+    overflow: hidden;
+  }
+  
+  /* ===== SALIB BESAR DI TENGAH ===== */
+  .main-cross {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+  
+  .main-cross::before,
+  .main-cross::after {
+    content: "";
+    position: absolute;
+    background: red;
+  }
+  
+  /* Vertikal besar */
+  .main-cross::before {
+    width: 18%;
+    height: 100%;
+    left: 41%;
+    top: 0;
+  }
+  
+  /* Horizontal besar */
+  .main-cross::after {
+    width: 100%;
+    height: 18%;
+    top: 41%;
+    left: 0;
+  }
+  
+  /* ===== SALIB KECIL DI TIAP SUDUT ===== */
+  .small-cross {
+    position: absolute;
+    width: 12%;
+    height: 12%;
+  }
+  
+  .small-cross::before,
+  .small-cross::after {
+    content: "";
+    position: absolute;
+    background: red;
+    top: 0;
+    left: 0;
+  }
+  
+  /* Batang horizontal */
+  .small-cross::before {
+    width: 100%;
+    height: 35%;
+    top: 32%;
+  }
+  
+  /* Batang vertikal */
+  .small-cross::after {
+    width: 35%;
+    height: 100%;
+    left: 32%;
+  }
+  
+  /* POSISI 4 SALIB KECIL */
+  .top-left {
+    top: 12%;
+    left: 12%;
+  }
+  .top-right {
+    top: 12%;
+    right: 12%;
+  }
+  .bottom-left {
+    bottom: 12%;
+    left: 12%;
+  }
+  .bottom-right {
+    bottom: 12%;
+    right: 12%;
+  }
+  
